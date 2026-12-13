@@ -606,7 +606,7 @@ qcv.addEventListener('pointerdown', ev => { if (!Q) return; ac(); const G = qGeo
 $('qBack').onclick = () => { $('quiz').classList.remove('on'); document.body.classList.remove('landscape'); Q = null; openLevel(RL); };
 
 /* ---------------- navegación ---------------- */
-const REVIEW_URL = '';
+const REVIEW_URL = 'https://www.amazon.com/review/create-review/?asin=B0HVXJKC8T';
 $('revBtn').innerHTML = REVIEW_URL ? `<a class="big y" style="justify-content:center;text-decoration:none" href="${REVIEW_URL}" target="_blank" rel="noopener">⭐ Write a review on Amazon</a>` : '';
 $('goHow').onclick = () => { show('how'); setHash('how'); };
 $('goRead').onclick = openReading;
