@@ -111,7 +111,7 @@ header.top small{display:block;font-size:12px;font-weight:700;color:var(--yel);l
    <li><b>Beide Hände</b>: tipp darauf, um nur die rechte oder nur die linke Hand zu üben. <b>Band</b>: spiel mit Schlagzeug und Bass.</li>
   </ol>
   <h3>App freischalten</h3>
-  <p>Lektion 1 ist frei. Um alles freizuschalten, bittet dich die App, einen <b>APP-CODE</b> aus deinem Buch zu scannen. Sie sagt dir die Seite. Das machst du nur einmal.</p>
+  <p>Um die App freizuschalten, bittet sie dich, einen <b>APP-CODE</b> aus deinem Buch zu scannen. Sie sagt dir die Seite. Das machst du nur einmal.</p>
   <button class="big y" id="howUnlock"><span class="ic">🔓</span><span>Jetzt freischalten</span></button>
   <p class="note">Klänge: Salamander Grand Piano by Alexander Holm (CC BY 3.0); Wurlitzer EP200 by Greg Sullivan (CC BY 3.0); Black And Blue Basses and Virtuosity Drums (CC0).</p>
   <p class="note">Für Erwachsene: Die App läuft im Webbrowser, ohne Download, ohne Konto und ohne Werbung. Auf dem Handy kannst du sie zum Startbildschirm hinzufügen.</p>
@@ -276,7 +276,7 @@ function drawStaffBlock(cx, X, Y, W, H, EV, meter, startBeat, nBars, opt) {
 }
 
 /* ---------------- librería ---------------- */
-function lessonFree(n) { return n === 1; }
+function lessonFree(n) { return false; }
 function buildLib() {
   let h = '', cur = 0;
   DATA.lessons.forEach(L => {
